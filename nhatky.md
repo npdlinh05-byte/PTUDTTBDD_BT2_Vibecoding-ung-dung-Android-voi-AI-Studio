@@ -118,3 +118,13 @@ Sau khi kiểm thử trên máy ảo, em cài đặt trực tiếp ứng dụng 
 
 <img src="images/11-n8n-tra-ket-qua.jpg" width="600">
 
+- **Kiểm thử bổ sung kết nối n8n Cloud từ máy ảo Pixel 6 trên laptop (Execution #53):**
+  - Gửi yêu cầu từ máy ảo `Pixel 6 API 34` (`Nguyen Can Be - K1234565432 - GCN Bảng điểm`) lên `https://dan-linh25.app.n8n.cloud/webhook/dang-ky-gcn`; n8n ghi nhận thành công và sinh mã phiếu `GCN-TNUT-9888`, đồng thời app hiển thị kết quả fallback `GCN-TNUT-4924` và lưu vào lịch sử.
+
+<img src="images/12-emulator-n8n-ket-qua.jpg" width="600">
+
+<img src="images/13-emulator-n8n-webhook.jpg" width="600">
+
+<img src="images/14-emulator-n8n-tra-ket-qua.jpg" width="600">
+
+
