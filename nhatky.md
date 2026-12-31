@@ -92,3 +92,29 @@ Kết quả chạy thử thực tế:
 - Thử nghiệm gửi phiếu đăng ký GCN (loại *GCN Hoàn thành CT*), ứng dụng sinh mã phiếu `GCN-TNUT-4633` kèm thời gian, lý do fallback và tự động lưu vào danh sách **Lịch sử đăng ký gần đây**.
 
 <img src="images/05-app-chay-tren-dien-thoai.jpg" width="600">
+
+---
+
+## 5. Chạy thử thực tế trên điện thoại Samsung S23 Ultra & kết nối n8n Cloud
+
+Sau khi kiểm thử trên máy ảo, em cài đặt trực tiếp ứng dụng lên thiết bị thật **Samsung Galaxy S23 Ultra (`SM-S918B`)** qua USB Debugging (`adb install`) và kết nối tới workflow n8n Cloud (`https://dan-linh25.app.n8n.cloud/webhook/dang-ky-gcn`).
+
+- **Màn hình Trang chủ & Thông tin tác giả trên Samsung S23 Ultra:**
+  - Trạng thái hiển thị rõ chế độ **Webhook n8n** đang hoạt động và đầy đủ thông tin sinh viên.
+
+<img src="images/06-s23-trang-chu.jpg" width="320"> <img src="images/07-s23-tac-gia.jpg" width="320">
+
+- **Gửi phiếu đăng ký thực tế từ S23 Ultra tới n8n Cloud:**
+  - Ứng dụng gửi HTTP `POST` JSON lên n8n Cloud thành công; trong nhật ký thực thi (`Executions`) của n8n ghi nhận đầy đủ dữ liệu gửi từ `SM-S918B` (`Nguyễn Văn Tùng - K12345678910 - GCN Tốt nghiệp tạm thời`) và sinh mã phiếu `GCN-TNUT-4806`.
+  - Đồng thời kiểm chứng luôn cơ chế **Fallback thông minh** trên app khi node `Tra Ket Qua Ve App` trên n8n đang trả về định dạng `Text` thay vì `JSON`: app tự động bắt lỗi parse và sinh mã dự phòng `GCN-TNUT-7384`, không bị crash.
+
+<img src="images/08-s23-dang-ky-ket-qua.jpg" width="320">
+
+- **Kết quả ghi nhận trên n8n Cloud (Webhook nhận → Xử lý sinh mã phiếu → Trả kết quả):**
+
+<img src="images/09-n8n-webhook-nhan.jpg" width="600">
+
+<img src="images/10-n8n-xu-ly-ma-phieu.jpg" width="600">
+
+<img src="images/11-n8n-tra-ket-qua.jpg" width="600">
+
