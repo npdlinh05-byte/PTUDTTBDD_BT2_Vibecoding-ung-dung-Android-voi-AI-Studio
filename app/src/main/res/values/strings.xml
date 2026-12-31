@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Đăng ký GCN TNUT</string>
+    <string name="default_webhook_url">https://example-n8n.domain/webhook/dang-ky-gcn</string>
+</resources>

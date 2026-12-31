@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tnut_primary">#1B4D9B</color>
+    <color name="tnut_primary_dark">#153E7E</color>
+    <color name="tnut_background">#F7F9FC</color>
+    <color name="ic_launcher_background">#1B4D9B</color>
+</resources>
