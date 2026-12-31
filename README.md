@@ -2,7 +2,7 @@
 
 Ứng dụng Android native được viết bằng **Kotlin** và **Jetpack Compose (Material 3)**, nâng cấp từ phiên bản **Bài 1 (MIT App Inventor)**. Ứng dụng hỗ trợ sinh viên Trường Đại học Kỹ thuật Công nghiệp - ĐH Thái Nguyên (TNUT) gửi yêu cầu đăng ký Giấy chứng nhận (GCN) tại `portal.tnut` thông qua luồng tự động hóa **n8n Webhook**.
 
-## Thông tin tác giả
+## Thông tin về tác giả
 
 - **Họ và tên:** Nguyễn Phạm Đan Linh
 - **MSSV:** K235480106095
