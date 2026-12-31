@@ -18,7 +18,11 @@ Tiếp nối và nâng cấp từ sản phẩm **Bài tập số 1** (ứng dụ
 
 <img src="images/00-bai1-mit-designer.jpg" width="600">
 
+*Hình 1: Giao diện thiết kế (Designer) màn hình Screen3 — Phiếu đăng ký Giấy chứng nhận của ứng dụng Bài 1 trên MIT App Inventor.*
+
 <img src="images/00-bai1-mit-blocks.jpg" width="600">
+
+*Hình 2: Các khối lệnh (Blocks) xử lý gửi dữ liệu HTTP POST JSON tới Webhook n8n và nhận kết quả trên MIT App Inventor (Bài 1).*
 
 ### Các yêu cầu đặt ra
 - **Ngôn ngữ & Giao diện:** Kotlin + Jetpack Compose Material 3, Navigation Compose 3 màn hình (`Trang chủ`, `Thông tin tác giả`, `Phiếu đăng ký GCN`), `minSdk = 24`, `targetSdk = 35`.
@@ -35,6 +39,8 @@ Tiếp nối và nâng cấp từ sản phẩm **Bài tập số 1** (ứng dụ
 Em đã trao đổi với trợ lý AI (Antigravity / Gemini) để phân tích yêu cầu đề bài, đối chiếu cấu trúc JSON Webhook từ Bài 1 và tinh chỉnh thành một prompt hoàn chỉnh cho Google AI Studio.
 
 <img src="images/01-y-tuong-prompt.jpg" width="600">
+
+*Hình 3: Quá trình trao đổi với AI để phân tích đề bài Bài tập số 2 và xây dựng prompt hoàn chỉnh.*
 
 ### Prompt cuối cùng sử dụng trong Google AI Studio
 
@@ -73,10 +79,14 @@ Dán prompt đã tinh chỉnh vào **Google AI Studio** (`aistudio.google.com`).
 
 <img src="images/02-aistudio-sinh-code.jpg" width="600">
 
+*Hình 4: Google AI Studio sinh toàn bộ mã nguồn Android (Kotlin + Jetpack Compose), README.md và giao diện xem trước cho dự án Đăng ký GCN TNUT.*
+
 ### Bước 3.2. Đưa mã nguồn lên GitHub (Public)
 Bổ sung file `.gitignore` chuẩn cho Android, khởi tạo Git và đẩy mã nguồn lên repository Public `PTUDTTBDD_BT2_Vibecoding-ung-dung-Android-voi-AI-Studio`.
 
 <img src="images/03-push-github.jpg" width="600">
+
+*Hình 5: Mã nguồn dự án và file README.md sau khi được đưa lên repository GitHub ở chế độ Public.*
 
 ### Bước 3.3. Mở dự án và biên dịch APK bằng Android Studio
 Mở dự án trong **Android Studio**, tiến hành Gradle Sync và biên dịch APK (`Build -> Generate App Bundles or APKs -> Generate APKs`).
@@ -86,6 +96,8 @@ Mở dự án trong **Android Studio**, tiến hành Gradle Sync và biên dịc
 > - Sau khi khắc phục, dự án Sync thành công và build APK hoàn tất không có lỗi (`Build DangKyGCN-TNUT: finished`).
 
 <img src="images/04-android-studio-build.jpg" width="600">
+
+*Hình 6: Android Studio Sync Gradle và biên dịch thành công APK (`Build DangKyGCN-TNUT: finished`) sau khi bổ sung `android.overridePathCheck=true`.*
 
 ---
 
@@ -99,6 +111,8 @@ Kết quả chạy thử thực tế:
 
 <img src="images/05-app-chay-tren-dien-thoai.jpg" width="600">
 
+*Hình 7: Ứng dụng Đăng ký GCN TNUT chạy trên máy ảo Pixel 6 (API 34), sinh mã phiếu `GCN-TNUT-4633` ở chế độ mô phỏng Offline và lưu lịch sử.*
+
 ---
 
 ## 5. Chạy thử thực tế trên điện thoại Samsung S23 Ultra & kết nối n8n Cloud
@@ -108,7 +122,13 @@ Sau khi kiểm thử trên máy ảo, em cài đặt trực tiếp ứng dụng 
 - **Màn hình Trang chủ & Thông tin tác giả trên Samsung S23 Ultra:**
   - Trạng thái hiển thị rõ chế độ **Webhook n8n** đang hoạt động và đầy đủ thông tin sinh viên.
 
-<img src="images/06-s23-trang-chu.jpg" width="320"> <img src="images/07-s23-tac-gia.jpg" width="320">
+<img src="images/06-s23-trang-chu.jpg" width="320">
+
+*Hình 8: Màn hình Trang chủ (`HomeScreen`) trên Samsung S23 Ultra hiển thị trạng thái kết nối Webhook n8n sẵn sàng.*
+
+<img src="images/07-s23-tac-gia.jpg" width="320">
+
+*Hình 9: Màn hình Thông tin tác giả (`AuthorScreen`) trên Samsung S23 Ultra hiển thị đầy đủ thông tin sinh viên Nguyễn Phạm Đan Linh — MSSV `K235480106095` — Lớp `K59KTP.K01`.*
 
 - **Gửi phiếu đăng ký thực tế từ S23 Ultra tới n8n Cloud:**
   - Ứng dụng gửi HTTP `POST` JSON lên n8n Cloud thành công; trong nhật ký thực thi (`Executions`) của n8n ghi nhận đầy đủ dữ liệu gửi từ `SM-S918B` (`Nguyễn Văn Tùng - K12345678910 - GCN Tốt nghiệp tạm thời`) và sinh mã phiếu `GCN-TNUT-4806`.
@@ -116,21 +136,35 @@ Sau khi kiểm thử trên máy ảo, em cài đặt trực tiếp ứng dụng 
 
 <img src="images/08-s23-dang-ky-ket-qua.jpg" width="320">
 
+*Hình 10: Màn hình Phiếu đăng ký GCN trên Samsung S23 Ultra khi gửi tới n8n Cloud và kích hoạt cơ chế fallback sinh mã `GCN-TNUT-7384` do phản hồi dạng Text.*
+
 - **Kết quả ghi nhận trên n8n Cloud (Webhook nhận → Xử lý sinh mã phiếu → Trả kết quả):**
 
 <img src="images/09-n8n-webhook-nhan.jpg" width="600">
 
+*Hình 11: Node `Webhook Nhan Yeu Cau` trên n8n Cloud (Execution #48) nhận thành công dữ liệu JSON từ thiết bị Samsung `SM-S918B`.*
+
 <img src="images/10-n8n-xu-ly-ma-phieu.jpg" width="600">
 
+*Hình 12: Node `Xu Ly & Sinh Ma Phieu` trên n8n Cloud xử lý thông tin sinh viên `Nguyễn Văn Tùng (K12345678910)` và sinh mã phiếu `GCN-TNUT-4806`.*
+
 <img src="images/11-n8n-tra-ket-qua.jpg" width="600">
+
+*Hình 13: Node `Tra Ket Qua Ve App` trên n8n Cloud trả kết quả phản hồi sau khi xử lý.*
 
 - **Kiểm thử bổ sung kết nối n8n Cloud từ máy ảo Pixel 6 trên laptop (Execution #53):**
   - Gửi yêu cầu từ máy ảo `Pixel 6 API 34` (`Nguyen Can Be - K1234565432 - GCN Bảng điểm`) lên `https://dan-linh25.app.n8n.cloud/webhook/dang-ky-gcn`; n8n ghi nhận thành công và sinh mã phiếu `GCN-TNUT-9888`, đồng thời app hiển thị kết quả fallback `GCN-TNUT-4924` và lưu vào lịch sử.
 
 <img src="images/12-emulator-n8n-ket-qua.jpg" width="600">
 
+*Hình 14: Ứng dụng trên máy ảo Pixel 6 (API 34) hiển thị kết quả đăng ký `GCN-TNUT-4924` và cập nhật danh sách Lịch sử đăng ký gần đây.*
+
 <img src="images/13-emulator-n8n-webhook.jpg" width="600">
 
+*Hình 15: Node `Webhook Nhan Yeu Cau` trên n8n Cloud (Execution #53) ghi nhận yêu cầu gửi từ máy ảo `Android 14; sdk_gphone64_x86_64`.*
+
 <img src="images/14-emulator-n8n-tra-ket-qua.jpg" width="600">
+
+*Hình 16: Node `Tra Ket Qua Ve App` trên n8n Cloud (Execution #53) xử lý dữ liệu của sinh viên `Nguyen Can Be` và sinh mã phiếu `GCN-TNUT-9888`.*
 
 
