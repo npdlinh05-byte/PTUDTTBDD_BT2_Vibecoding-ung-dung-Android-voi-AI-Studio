@@ -14,6 +14,12 @@
 ### Ý tưởng ban đầu
 Tiếp nối và nâng cấp từ sản phẩm **Bài tập số 1** (ứng dụng 3 màn hình *Đăng ký Giấy chứng nhận tại `portal.tnut` kết hợp n8n Webhook* viết bằng MIT App Inventor), ở Bài tập số 2 em nâng cấp toàn bộ ứng dụng thành **ứng dụng Android native** hiện đại sử dụng **Kotlin** và **Jetpack Compose (Material 3)**.
 
+*(Hình ảnh nền tảng Bài 1 thực hiện trên MIT App Inventor — giao diện Designer & Blocks của `Screen3` gửi dữ liệu tới `https://dan-linh25.app.n8n.cloud/webhook/dang-ky-gcn`):*
+
+<img src="images/00-bai1-mit-designer.jpg" width="600">
+
+<img src="images/00-bai1-mit-blocks.jpg" width="600">
+
 ### Các yêu cầu đặt ra
 - **Ngôn ngữ & Giao diện:** Kotlin + Jetpack Compose Material 3, Navigation Compose 3 màn hình (`Trang chủ`, `Thông tin tác giả`, `Phiếu đăng ký GCN`), `minSdk = 24`, `targetSdk = 35`.
 - **Chức năng chính:**
